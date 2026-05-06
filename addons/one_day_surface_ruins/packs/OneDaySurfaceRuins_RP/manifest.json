@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Day Surface Ruins RP",
+    "description": "Resource pack metadata for One Day Surface Ruins.",
+    "uuid": "29f31c34-f287-4060-8182-f8ed4b879a7e",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "c0b37519-6e02-4a0f-b52e-fefbb7ad3f32",
+      "version": [1, 0, 0]
+    }
+  ]
+}

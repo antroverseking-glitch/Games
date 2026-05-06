@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "One Day Surface Ruins BP",
+    "description": "Small <1 day structure addon with 3 custom ruins.",
+    "uuid": "08cb37ee-ac53-4ca0-927b-6082d7b7cb8f",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "496341ef-bf4f-43ec-8f22-b9a3d2ef7579",
+      "version": [1, 0, 0]
+    }
+  ]
+}
