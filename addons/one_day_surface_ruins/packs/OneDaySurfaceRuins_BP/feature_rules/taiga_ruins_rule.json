@@ -1,0 +1,31 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:feature_rules": {
+    "description": {
+      "identifier": "oneday:taiga_surface_ruins_rule",
+      "places_feature": "oneday:surface_ruin_b_feature"
+    },
+    "conditions": {
+      "placement_pass": "surface_pass",
+      "minecraft:biome_filter": [
+        {
+          "test": "has_biome_tag",
+          "operator": "==",
+          "value": "taiga"
+        }
+      ]
+    },
+    "distribution": {
+      "iterations": 0.03,
+      "x": {
+        "distribution": "uniform",
+        "extent": [0, 16]
+      },
+      "z": {
+        "distribution": "uniform",
+        "extent": [0, 16]
+      },
+      "y": "query.heightmap(variable.worldx, variable.worldz)"
+    }
+  }
+}

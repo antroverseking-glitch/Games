@@ -1,0 +1,15 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "oneday:surface_ruin_c_feature"
+    },
+    "structure_name": "oneday:surface_ruin_c",
+    "facing_direction": "random",
+    "adjustment_radius": 8,
+    "constraints": {
+      "grounded": {},
+      "unburied": {}
+    }
+  }
+}
